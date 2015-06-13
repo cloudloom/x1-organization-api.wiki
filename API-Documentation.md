@@ -1130,43 +1130,202 @@ $
 ###Find Base Currencies
 
 Summary to be added.
-
-    $curl http://localhost:20080/organization/{organizationUid}/currencies/base
-    >
-    >
-    <
-    <
-    $
+```
+$curl -v -H "Content-Type: application/json" -X GET -d "{\"pas
+sive\":false,\"name\":\"INR\",\"iso4217Code\":\"iso4217code\",\"subUnit110\":\"s
+ubunit110\",\"image\":\"Image\",\"currencyType\":\"BASE\"}" http://localhost:200
+80/organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/currencies
+/base
+* Adding handle: conn: 0x20ed178
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x20ed178) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> GET /organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/curren
+cies/base HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 122
+>
+* upload completely sent off: 122 out of 122 bytes
+< HTTP/1.1 200 OK
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 12:16:28 GMT
+<
+[{"passive":false,"name":"INR","iso4217Code":"iso4217code","subUnit110":"subunit
+110","image":"Image","currencyType":"BASE"}]* Connection #0 to host localhost left intact
+$
+```
 
 ###Find Organization Units
 
 Summary to be added.
+```
+$curl -v -H "Content-Type: application/json" -X GET -d "{\"pas
+sive\":false,\"name\":\"Yorkshire\",\"description\":\"0a9d38c1-d013-4fcd-9045-51
+8379eb32b9\",\"organizationFunctions\":[\"SALES\",\"PURCHASE\"],\"addresses\":[{
+\"passive\":false,\"name\":\"MMP\",\"building\":\"XYZ Complex\",\"street\":\"KR
+Road\",\"region\":\"Basavanagudi\",\"city\":\"Bangalore\",\"district\":\"Bangalo
+re\",\"state\":\"Karnataka\",\"country\":\"India\",\"zip\":\"560004\",\"addressT
+ype\":\"BRANCH\",\"defaultAddress\":false},{\"passive\":false,\"name\":\"MMPBV\"
+,\"building\":\"Vlasveen\",\"street\":\"9301 PS\",\"region\":\"Roden\",\"city\":
+\"Roden\",\"district\":\"Roden\",\"state\":\"Roden\",\"country\":\"NL\",\"zip\":
+\"9301 PS\",\"addressType\":\"HEAD_OFFICE\",\"defaultAddress\":false}],\"contact
+Persons\":[{\"passive\":false,\"firstName\":\"Syed\",\"lastName\":\"Sadath\",\"b
+irthDay\":1430308585566,\"gender\":\"MALE\",\"image\":\"Image\",\"emails\":{\"sa
+dath@mmp.com\":\"PERSONAL\"},\"phones\":{\"9898988889888\":\"MOBILE\"},\"personT
+ypes\":[],\"defaultContactPerson\":false}],\"phones\":[{\"passive\":false,\"numb
+er\":1430308585569,\"extension\":84476000,\"phoneType\":\"HOME\",\"defaultPhone\
+":false,\"defaultContactNumber\":false}],\"emails\":[{\"passive\":false,\"email\
+":\"xyz@gmail.com\",\"emailType\":\"BUSINESS\",\"defaultEmail\":false}],\"depart
+ments\":[{\"passive\":false,\"name\":\"Loan\",\"description\":\"Account desc\"}]
+,\"businessLines\":[{\"passive\":false,\"name\":\"Business Line1\",\"description
+\":\"Business line description\"}],\"children\":[]}" http://localhost:20080/orga
+nization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/organizationunits
 
-    $curl http://localhost:20080/organization/{organizationUid}/organizationunits
-    >
-    >
-    <
-    <
-    $
+* Adding handle: conn: 0x20be848
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x20be848) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> GET /organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/organi
+zationunits HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 1297
+> Expect: 100-continue
+>
+< HTTP/1.1 100 Continue
+< HTTP/1.1 200 OK
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 12:19:54 GMT
+<
+[{"uid":"5e413381-3228-4e84-9714-d542cf350492","passive":false,"name":"Yorkshire
+ ","description":"86f7f4dc-8e7e-44fd-968c-e0d5ed05ef54","organizationFunctions":
+["PURCHASE","SALES"],"addresses":[{"passive":false,"name":"MMP","building":"XYZ
+Complex","street":"KR Road","region":"Basavanagudi","city":"Bangalore","district
+":"Bangalore","state":"Karnataka","country":"India","zip":"560004","addressType"
+:"BRANCH","defaultAddress":false},{"passive":false,"name":"MMPBV","building":"Vl
+asveen","street":"9301PS","region":"Roden","city":"Roden","district":"Roden","st
+ate":"Roden","country":"NL","zip":"9301PS","addressType":"HEAD_OFFICE","defaultA
+ddress":false}],"contactPersons":[{"passive":false,"firstName":"Syed","lastName"
+:"Sadath","birthDay":1430307967000,"gender":"MALE","image":"Image","emails":{"sa
+dath@mmp.com":"PERSONAL"},"phones":{"9898988889888":"MOBILE"},"personTypes":[],"
+defaultContactPerson":false}],"phones":[{"passive":false,"number":1430307967197,
+"extension":83857629,"phoneType":"HOME","defaultPhone":false,"defaultContactNumb
+er":false}],"emails":[{"passive":false,"email":"64fe23d3-91f8-4f0e-90d8-9a9d4a41
+5fb2","emailType":"BUSINESS","defaultEmail":false}],"departments":[{"passive":fa
+lse,"name":"Loan","description":"Accountdesc"}],"businessLines":[{"passive":fals
+e,"name":"Business Line1","description":"Business line description"}],"children"
+:[{"passive":false,"name":"Yorkshire","description":"c10ada66-224b-44c9-95a4-ddd
+69b40c9e9","organizationFunctions":["PURCHASE","SALES"],"addresses":[{"passive":
+false,"name":"MMP","building":"XYZ Complex","street":"KR Road","region":"Basavan
+agudi","city":"Bangalore","district":"Bangalore","state":"Karnataka","country":"
+India","zip":"560004","addressType":"BRANCH","defaultAddress":false},{"passive":
+false,"name":"MMPBV","building":"Vlasveen","street":"9301PS","region":"Roden","c
+ity":"Roden","district":"Roden","state":"Roden","country":"NL","zip":"9301PS","a
+ddressType":"HEAD_OFFICE","defaultAddress":false}],"contactPersons":[{"passive":
+false,"firstName":"Syed","lastName":"Sadath","birthDay":1430308269000,"gender":"
+MALE","image":"Image","emails":{"sadath@mmp.com":"PERSONAL"},"phones":{"98989888
+89888":"MOBILE"},"personTypes":[],"defaultContactPerson":false}],"phones":[{"pas
+sive":false,"number":1430308269831,"extension":84160263,"phoneType":"HOME","defa
+ultPhone":false,"defaultContactNumber":false}],"emails":[{"passive":false,"email
+":"a26204c9-2cf6-44ca-8393-0650484d6800","emailType":"BUSINESS","defaultEmail":f
+alse}],"departments":[{"passive":false,"name":"Loan","description":"Accountdesc"
+}],"businessLines":[{"passive":false,"name":"Business Line1","description":"Busi
+ness line description"}],"children":[]}]}]* Connection #0 to host localhost left intact
+$
+```
 
 ###Find Contact Numbers
 
 Summary to be added.
-
-    $curl http://localhost:20080/organization/{organizationUid}/contactnumbers
-    >
-    >
-    <
-    <
-    $
+```
+$curl -v -H "Content-Type: application/json" -X GET -d "{\"pas
+sive\":false,\"number\":1430223263871,\"extension\":-845697,\"phoneType\":\"HOME
+\",\"defaultPhone\":false,\"defaultContactNumber\":false}" http://localhost:2008
+0/organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/contactnumb
+ers
+* Adding handle: conn: 0x9ed168
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x9ed168) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> GET /organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/contac
+tnumbers HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 129
+>
+* upload completely sent off: 129 out of 129 bytes
+< HTTP/1.1 200 OK
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 12:22:32 GMT
+<
+[{"passive":false,"number":1430222805220,"extension":-1304348,"phoneType":"HOME"
+,"defaultPhone":true,"defaultContactNumber":true},{"passive":false,"number":1430
+222633695,"extension":-1475873,"phoneType":"HOME","defaultPhone":false,"defaultC
+ontactNumber":false}]* Connection #0 to host localhost left intact
+$
+```
 
 ###Find Emails
 
 Summary to be added.
-
-    $curl http://localhost:20080/organization/{organizationUid}/emails
-    >
-    >
-    <
-    <
-    $
+```
+$curl -v -H "Content-Type: application/json" -X GET -d "{\"pas
+sive\":false,\"email\":\"643a697b-bda4-4918-a91d-659af95c40cb\",\"emailType\":\"
+BUSINESS\",\"defaultEmail\":false}" http://localhost:20080/organization-api/orga
+nization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/emails
+* Adding handle: conn: 0x9ed0c0
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x9ed0c0) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> GET /organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/emails
+ HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 108
+>
+* upload completely sent off: 108 out of 108 bytes
+< HTTP/1.1 200 OK
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 12:25:45 GMT
+<
+[{"passive":false,"email":"xyz@gmail.com","emailType":"BUSINESS","defaultEmail":
+false}]* Connection #0 to host localhost left intact
+$
+```
