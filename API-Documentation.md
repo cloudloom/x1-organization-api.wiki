@@ -10,3 +10,13 @@ Some explanation.
     $
 
 ###Add Organization Unit
+
+Summary to be added.
+     
+    $curl http://localhost:20080/organization/{organizationUid}/organizationunit
+    >
+    >
+    <
+    <
+    $
+
