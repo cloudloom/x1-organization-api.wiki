@@ -1,1 +1,1 @@
-dummy image holder
+[[images/organization_sample_data_representation.png]]
