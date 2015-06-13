@@ -75,7 +75,7 @@ $
 
 Summary to be added.
 ```     
-curl -v  -H "Content-Type: application/json" -X PUT -d  "{\"p
+$curl -v  -H "Content-Type: application/json" -X PUT -d  "{\"p
 assive\":false,\"name\":\"Yorkshire \",\"description\":\"86f7f4dc-8e7e-44fd-968c
 -e0d5ed05ef54\",\"organizationFunctions\":[\"SALES\",\"PURCHASE\"],\"addresses\"
 :[{\"passive\":false,\"name\":\"MMP\",\"building\":\"XYZ Complex\",\"street\":\"
@@ -429,6 +429,7 @@ faultEmail":false}],"departments":[{"passive":false,"name":"Loan","description":
 "Accountdesc"}],"businessLines":[{"passive":false,"name":"Business Line1","descr
 iption":"Business line description"}],"children":[]}]}]}* Connection #0 to host
 localhost left intact
+$
 ```
 
 ###Add Contact Person
@@ -592,6 +593,7 @@ l":"a26204c9-2cf6-44ca-8393-0650484d6800","emailType":"BUSINESS","defaultEmail":
 false}],"departments":[{"passive":false,"name":"Loan","description":"Accountdesc
 "}],"businessLines":[{"passive":false,"name":"Business Line1","description":"Bus
 iness line description"}],"children":[]}]}]}* Connection #0 to host localhost left intact
+$
 ```
 
 ###Add Contact Number
@@ -676,6 +678,7 @@ ctNumber":false}],"emails":[{"passive":false,"email":"a26204c9-2cf6-44ca-8393-06
 ve":false,"name":"Loan","description":"Accountdesc"}],"businessLines":[{"passive
 ":false,"name":"Business Line1","description":"Business line description"}],"chi
 ldren":[]}]}]}* Connection #0 to host localhost left intact
+$
 ```
 ###Set Default Contact Number
 
@@ -849,6 +852,7 @@ USINESS","defaultEmail":false}],"departments":[{"passive":false,"name":"Loan","d
 escription":"Accountdesc"}],"businessLines":[{"passive":false,"name":"Business L
 ine1","description":"Business line description"}],"children":[]}]}]}* Connection
  #0 to host localhost left intact
+$
 ```
 
 ###Set Default Email
@@ -1035,8 +1039,7 @@ $
 
 Summary to be added.
 ```
-  
-C:\Users\Vishwajit>curl -v -H "Content-Type: application/json" -X PUT -d "{\"pas
+$curl -v -H "Content-Type: application/json" -X PUT -d "{\"pas
 sive\":false,\"name\":\"MMP\",\"building\":\"XYZ Complex\",\"street\":\"KR Road\
 ",\"region\":\"Basavanagudi\",\"city\":\"Bangalore\",\"district\":\"Bangalore\",
 \"state\":\"Karnataka\",\"country\":\"India\",\"zip\":\"560004\",\"addressType\"
