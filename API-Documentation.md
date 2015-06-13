@@ -208,13 +208,35 @@ $
 ###Delete Organization
 
 Summary to be added.
-
-    $curl http://localhost:20080/organization/{organizationUid}/
-    >
-    >
-    <
-    <
-    $
+```
+$curl -v -H "Content-Type: application/json" -X DELETE http://
+localhost:20080/organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d84722
+6a/
+* Adding handle: conn: 0x202ce30
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x202ce30) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> DELETE /organization-api/organization/13c7abaf-bb24-4ab2-bfe9-a112d847226a/ HT
+TP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+>
+< HTTP/1.1 200 OK
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 12:38:30 GMT
+<
+true* Connection #0 to host localhost left intact
+$
+```
 
 ###Add Base Currency
 
