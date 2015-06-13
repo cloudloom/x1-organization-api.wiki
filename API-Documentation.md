@@ -1,41 +1,41 @@
 ### Create Organization
 
 Some explanation. 
-
-`$curl -v  -H "Content-Type: application/json" -X POST -d "{\"code\":\"70712c62-76fc-42fb-9ed7-034322c58e5d\",\"name\":\"ABCBank\",\"description\":\"3a2ef8b2-beb3-40a3-aedb-905c9c5a2346\",\"website\":\"d691807b-8e6a-461a-ad5e-c08ccf6eb421\",\"image\":\"1c019ec6-a349-41ac-b2f0-a18c81c2b343\",\"addresses\":[],\"currencies\":[],\"timezones\":[],\"contactPersons\":[],\"phones\":[],\"emails\":[],\"organizationUnits\":[]}" http://localhost:20080/organization-api/organization`
-`* Adding handle: conn: 0x204d360`
-`* Adding handle: send: 0`
-`* Adding handle: recv: 0`
-`* Curl_addHandleToPipeline: length: 1`
-`* - Conn 0 (0x204d360) send_pipe: 1, recv_pipe: 0`
-`* About to connect() to localhost port 20080 (#0)`
-`*   Trying ::1...`
-`* Connected to localhost (::1) port 20080 (#0)`
-`> POST /organization-api/organization HTTP/1.1`
-`> User-Agent: curl/7.30.0`
-`> Host: localhost:20080`
-`> Accept: */*`
-`> Content-Type: application/json`
-`> Content-Length: 326`
-`>`
-`* upload completely sent off: 326 out of 326 bytes`
-`< HTTP/1.1 201 Created`
-`* Server Apache-Coyote/1.1 is not blacklisted`
-`< Server: Apache-Coyote/1.1`
-`< Content-Type: application/json;charset=UTF-8`
-`< Transfer-Encoding: chunked`
-`< Date: Sat, 13 Jun 2015 10:18:15 GMT`
-`<`
-`{"uid":"e6c06b07-bf06-45de-8968-52e2007398ca","passive":false,"code":"70712c62-7`
-`6fc-42fb-9ed7-034322c58e5d","name":"ABCBank","description":"3a2ef8b2-beb3-40a3-a`
-`edb-905c9c5a2346","website":"d691807b-8e6a-461a-ad5e-c08ccf6eb421","image":"1c01`
-`9ec6-a349-41ac-b2f0-a18c81c2b343","addresses":[],"currencies":[],"timezones":[],`
-`"contactPersons":[],"phones":[],"emails":[],"organizationUnits":[]}* Connection`
-`#0 to host localhost left intact`
-
-
-`$`
-
+```
+$curl -v  -H "Content-Type: application/json" -X POST -d "{\"code\":\"70712c62-76fc-42fb-9ed7-     
+034322c58e5d\",\"name\":\"ABCBank\",\"description\":\"3a2ef8b2-beb3-40a3-aedb-    
+905c9c5a2346\",\"website\":\"d691807b-8e6a-461a-ad5e-c08ccf6eb421\",\"image\":\"1c019ec6-a349-41ac-b2f0-a18c81c2b343\",\"addresses\":[],\"currencies\":[],\"timezones\":[],\"contactPersons\":[],\"phones\":[],\"emails\":[],\"organizationUnits\":[]}" http://localhost:20080/organization-api/organization
+* Adding handle: conn: 0x204d360
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x204d360) send_pipe: 1, recv_pipe: 0
+* About to connect() to localhost port 20080 (#0)
+*   Trying ::1...
+* Connected to localhost (::1) port 20080 (#0)
+> POST /organization-api/organization HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: localhost:20080
+> Accept: */*
+> Content-Type: application/json
+> Content-Length: 326
+>
+* upload completely sent off: 326 out of 326 bytes
+< HTTP/1.1 201 Created
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Type: application/json;charset=UTF-8
+< Transfer-Encoding: chunked
+< Date: Sat, 13 Jun 2015 10:18:15 GMT
+<
+{"uid":"e6c06b07-bf06-45de-8968-52e2007398ca","passive":false,"code":"70712c62-7
+6fc-42fb-9ed7-034322c58e5d","name":"ABCBank","description":"3a2ef8b2-beb3-40a3-a
+edb-905c9c5a2346","website":"d691807b-8e6a-461a-ad5e-c08ccf6eb421","image":"1c01
+9ec6-a349-41ac-b2f0-a18c81c2b343","addresses":[],"currencies":[],"timezones":[],
+"contactPersons":[],"phones":[],"emails":[],"organizationUnits":[]}* Connection
+#0 to host localhost left intact
+$
+```
 
 ### Get all Organizations
 
@@ -245,6 +245,3 @@ Summary to be added.
     <
     <
     $
-
-
-
