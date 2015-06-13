@@ -1,3 +1,15 @@
+### Create Organization
+
+Some explanation. 
+
+    $curl http://localhost:20080/organization
+    >
+    >
+    <
+    <
+    $
+
+
 ### Get all Organizations
 
 Some explanation. 
